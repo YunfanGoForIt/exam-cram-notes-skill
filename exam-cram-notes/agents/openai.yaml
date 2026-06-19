@@ -1,0 +1,4 @@
+interface:
+  display_name: "Exam Cram Notes"
+  short_description: "Generate short exam-cram notes from course materials."
+  default_prompt: "Use $exam-cram-notes to generate concise exam-cram notes from these course materials."
